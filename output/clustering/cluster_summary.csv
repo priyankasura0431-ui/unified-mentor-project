@@ -1,0 +1,3 @@
+Cluster,learners,avg_age,gender_distribution,avg_courses_enrolled,avg_enrollment_frequency,avg_spending,avg_course_rating,avg_learning_depth,preferred_category,preferred_level,preferred_type,avg_diversity
+0,773,25.102199223803364,Female,8.891332470892626,8.756791720569211,931.0057697283311,3.1252797075714285,0.6516995617577764,Artificial Intelligence,Advanced,Free,0.5086244070720137
+1,2227,24.929950606196677,Male,1.4041311180960934,1.4005388414907949,86.06017512348451,3.136314792078151,0.672534557693965,Cybersecurity,Advanced,Free,0.1127825175871875

@@ -1,0 +1,124 @@
+{
+  "missing_values": {
+    "Age": 0,
+    "total_courses_enrolled": 0,
+    "enrollment_frequency": 0,
+    "number_of_transactions": 0,
+    "unique_courses_enrolled": 0,
+    "average_course_rating_enrolled": 0,
+    "total_spending": 0,
+    "average_spending": 0,
+    "median_spending": 0,
+    "spending_variability": 0,
+    "num_unique_categories_explored": 0,
+    "diversity_score": 0,
+    "learning_depth_index": 0,
+    "Gender=Female": 0,
+    "Gender=Male": 0,
+    "preferred_course_category=Artificial Intelligence": 0,
+    "preferred_course_category=Business": 0,
+    "preferred_course_category=Cybersecurity": 0,
+    "preferred_course_category=Data Science": 0,
+    "preferred_course_category=Design": 0,
+    "preferred_course_category=Digital Marketing": 0,
+    "preferred_course_category=Finance": 0,
+    "preferred_course_category=Machine Learning": 0,
+    "preferred_course_category=Marketing": 0,
+    "preferred_course_category=Programming": 0,
+    "preferred_course_category=Project Management": 0,
+    "preferred_course_category=Web Development": 0,
+    "preferred_course_level=Advanced": 0,
+    "preferred_course_level=Beginner": 0,
+    "preferred_course_level=Intermediate": 0,
+    "preferred_course_type=Free": 0,
+    "preferred_course_type=Paid": 0
+  },
+  "constant_features": [],
+  "near_zero_variance_features": [],
+  "duplicate_columns": [
+    "number_of_transactions",
+    "unique_courses_enrolled"
+  ],
+  "highly_correlated_pairs": [
+    [
+      "total_courses_enrolled",
+      "enrollment_frequency",
+      0.999
+    ],
+    [
+      "total_courses_enrolled",
+      "number_of_transactions",
+      1.0
+    ],
+    [
+      "total_courses_enrolled",
+      "unique_courses_enrolled",
+      1.0
+    ],
+    [
+      "total_courses_enrolled",
+      "num_unique_categories_explored",
+      0.983
+    ],
+    [
+      "total_courses_enrolled",
+      "diversity_score",
+      0.983
+    ],
+    [
+      "enrollment_frequency",
+      "number_of_transactions",
+      0.999
+    ],
+    [
+      "enrollment_frequency",
+      "unique_courses_enrolled",
+      0.999
+    ],
+    [
+      "enrollment_frequency",
+      "num_unique_categories_explored",
+      0.983
+    ],
+    [
+      "enrollment_frequency",
+      "diversity_score",
+      0.983
+    ],
+    [
+      "number_of_transactions",
+      "unique_courses_enrolled",
+      1.0
+    ],
+    [
+      "number_of_transactions",
+      "num_unique_categories_explored",
+      0.983
+    ],
+    [
+      "number_of_transactions",
+      "diversity_score",
+      0.983
+    ],
+    [
+      "unique_courses_enrolled",
+      "num_unique_categories_explored",
+      0.983
+    ],
+    [
+      "unique_courses_enrolled",
+      "diversity_score",
+      0.983
+    ],
+    [
+      "average_spending",
+      "median_spending",
+      0.956
+    ],
+    [
+      "num_unique_categories_explored",
+      "diversity_score",
+      1.0
+    ]
+  ]
+}

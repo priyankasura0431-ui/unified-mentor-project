@@ -1,0 +1,13 @@
+{
+  "learners_with_top5": 3000,
+  "learners_with_top10": 3000,
+  "learners_without_top5": 0,
+  "learners_without_top10": 0,
+  "already_enrolled_excluded": true,
+  "duplicate_recommendations": 0,
+  "score_range_ok": true,
+  "ranks_ordered": true,
+  "missing_course_metadata": 0,
+  "missing_reasons": 0,
+  "recommendations_in_courses_dataset": true
+}

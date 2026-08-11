@@ -1,0 +1,3 @@
+ClusterID,LearnerCount,PercentageOfTotal,AvgAge,GenderDistribution,AvgTotalCoursesEnrolled,AvgEnrollmentFrequency,AvgTransactions,AvgTotalSpending,AvgSpending,AvgCourseRating,AvgCategoryDiversity,AvgLearningDepthIndex,PreferredCategory,PreferredLevel,PreferredCourseType
+0,773,25.77,25.1,"{'Female': 407, 'Male': 366}",8.89,8.76,8.89,931.01,133.67,3.13,0.5086,0.6517,Artificial Intelligence,Advanced,Free
+1,2227,74.23,24.93,"{'Male': 1114, 'Female': 1113}",1.4,1.4,1.4,86.06,73.96,3.14,0.1128,0.6725,Cybersecurity,Advanced,Free

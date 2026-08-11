@@ -1,0 +1,102 @@
+{
+  "dashboard_goal": "Create a lightweight interactive dashboard that lets a user explore learner segments, personas, and precomputed Stage 5 recommendations using the verified Stage 1-5 outputs without re-running or redefining the recommendation engine.",
+  "proposed_technology": "A Python-based dashboard using Streamlit for the UI and pandas for data loading; if Streamlit is not available in the current environment, install it as a dependency before implementation.",
+  "required_files": [
+    "output/data_processed/users_cleaned.csv",
+    "output/data_processed/courses_cleaned.csv",
+    "output/data_processed/transactions_cleaned.csv",
+    "output/clustering/learner_profiles_with_clusters.csv",
+    "output/clustering/cluster_summary.csv",
+    "output/stage4/cluster_interpretation.csv",
+    "output/stage4/cluster_personas.csv",
+    "output/stage4/cluster_course_analysis.csv",
+    "output/stage5/top_5_recommendations.csv",
+    "output/stage5/top_10_recommendations.csv",
+    "output/stage5/recommendation_scores.csv",
+    "output/stage5/recommendation_explanations.csv",
+    "output/stage5/recommendation_metrics.json",
+    "output/stage5/recommendation_validation.json",
+    "output/stage5/recommendation_scoring_document.json"
+  ],
+  "required_columns": {
+    "learner_profiles": ["UserID", "Cluster", "Age", "Gender", "total_courses_enrolled", "enrollment_frequency", "total_spending", "average_spending", "average_course_rating_enrolled", "diversity_score", "learning_depth_index", "preferred_course_category", "preferred_course_level", "preferred_course_type"],
+    "courses": ["CourseID", "CourseName", "CourseCategory", "CourseLevel", "CourseType", "CourseRating"],
+    "transactions": ["UserID", "CourseID", "TransactionDate"],
+    "top5": ["UserID", "Cluster", "CourseID", "CourseName", "CourseCategory", "CourseLevel", "CourseType", "RecommendationScore", "Rank", "Explanation"],
+    "top10": ["UserID", "Cluster", "CourseID", "CourseName", "CourseCategory", "CourseLevel", "CourseType", "RecommendationScore", "Rank", "Explanation"],
+    "personas": ["ClusterID", "PersonaName", "BehavioralDescription", "EngagementLevel", "SpendingBehavior", "LearningDepth", "CourseLevelPreference", "CourseTypePreference", "KeyCharacteristics"]
+  },
+  "planned_pages_or_sections": [
+    "Overview dashboard with cluster summary and key metrics",
+    "Learner explorer with user selection and persona display",
+    "Recommendation view showing Top 5 and Top 10 recommendations",
+    "Cluster analysis section with persona and course-behavior insights",
+    "Validation and metrics section summarizing Stage 5 outputs"
+  ],
+  "learner_selection_method": "Allow selection by UserID through a dropdown or searchable select box, with fallback to cluster-based filtering if a learner ID is not provided.",
+  "recommendation_display": "Show the selected learner's Top 5 and Top 10 recommendations in ranked tables with score, course details, and explanation text.",
+  "persona_display": "Show the learner's assigned cluster and the corresponding persona metadata, including engagement, spending behavior, and learning preferences.",
+  "metrics_to_display": [
+    "Number of learners per cluster",
+    "Average spending and enrollment by cluster",
+    "Top recommended course categories",
+    "Proxy metrics from Stage 5",
+    "Validation status from Stage 5"
+  ],
+  "charts_or_visualizations": [
+    "Cluster size bar chart",
+    "Cluster spending and engagement comparison charts",
+    "Top recommended course category distribution",
+    "Recommendation score distribution chart",
+    "Optional course-type or level preference chart"
+  ],
+  "interaction_features": [
+    "UserID selector",
+    "Cluster filter",
+    "Persona-based drill-down",
+    "Top-N toggle between 5 and 10",
+    "Course detail hover or expandable information",
+    "Optional download of the current view"
+  ],
+  "file_structure": {
+    "src": [
+      "recommendation_engine.py",
+      "stage1_pipeline.py",
+      "stage2_feature_engineering.py",
+      "stage3_clustering.py",
+      "stage4_interpretation.py"
+    ],
+    "output": [
+      "data_processed/",
+      "clustering/",
+      "stage4/",
+      "stage5/"
+    ],
+    "app": [
+      "app/",
+      "app/main.py"
+    ]
+  },
+  "required_dependencies": [
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "streamlit"
+  ],
+  "implementation_steps": [
+    "Load the verified Stage 4 and Stage 5 CSV/JSON artifacts from output/.",
+    "Create a Streamlit entry point under app/main.py.",
+    "Build a sidebar for learner selection and cluster filtering.",
+    "Render a cluster summary section using the Stage 4 interpretation and persona files.",
+    "Render the selected learner's Top 5 and Top 10 recommendations from the Stage 5 outputs.",
+    "Add charts based on the cluster and recommendation metrics files.",
+    "Validate that the dashboard reads only the existing outputs and does not alter the Stage 1-5 logic."
+  ],
+  "potential_issues": [
+    "Streamlit is not installed in the current environment, so dependency setup is required before implementation.",
+    "The current recommendation outputs are precomputed and should be read as static artifacts; this avoids re-creating the engine but means the dashboard will depend on those files being present.",
+    "Some Stage 4 fields are stored as strings or nested dictionaries in CSVs, so any display logic should parse them carefully.",
+    "The dashboard should avoid making claims about real-world recommendation accuracy since the project has only offline proxy metrics."
+  ]
+}

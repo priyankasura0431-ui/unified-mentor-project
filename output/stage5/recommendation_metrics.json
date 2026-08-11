@@ -1,0 +1,92 @@
+{
+  "proxy_metrics": {
+    "coverage_top5": 1.0,
+    "coverage_top10": 1.0,
+    "eligible_candidates_per_learner": 56.67,
+    "average_recommendation_score_top5": 0.5496,
+    "average_recommendation_score_top10": 0.5107,
+    "category_diversity_top5": 1.0,
+    "category_diversity_top10": 1.0,
+    "preferred_category_match_rate_top5": 0.2555,
+    "preferred_level_match_rate_top5": 0.9259,
+    "preferred_type_match_rate_top5": 0.6764,
+    "average_recommended_rating_top5": 4.2493,
+    "average_recommended_rating_top10": 3.9457
+  },
+  "example_recommendations": [
+    {
+      "UserID": "U00003",
+      "Cluster": 0,
+      "LearnerPersona": "High-Engagement Explorers",
+      "Top5Courses": [
+        {
+          "CourseName": "Email Marketing",
+          "RecommendationScore": 0.542088,
+          "Rank": 1,
+          "Explanation": "Matches your preferred category; Reasonable level fit; Highly rated course; Popular among learners in your segment"
+        },
+        {
+          "CourseName": "3D Modeling",
+          "RecommendationScore": 0.527043,
+          "Rank": 2,
+          "Explanation": "Matches your preferred learning level; Highly rated course; Popular among learners in your segment; Matches your preferred course type"
+        },
+        {
+          "CourseName": "Full-Stack Web Development",
+          "RecommendationScore": 0.506994,
+          "Rank": 3,
+          "Explanation": "Matches your preferred learning level; Highly rated course; Popular among learners in your segment"
+        },
+        {
+          "CourseName": "Sales Mastery",
+          "RecommendationScore": 0.493334,
+          "Rank": 4,
+          "Explanation": "Matches your preferred learning level; Solid course rating; Popular among learners in your segment; Matches your preferred course type"
+        },
+        {
+          "CourseName": "Deep Learning",
+          "RecommendationScore": 0.471345,
+          "Rank": 5,
+          "Explanation": "Matches your preferred learning level; Solid course rating; Popular among learners in your segment"
+        }
+      ]
+    },
+    {
+      "UserID": "U00001",
+      "Cluster": 1,
+      "LearnerPersona": "Focused Low-Engagement Learners",
+      "Top5Courses": [
+        {
+          "CourseName": "Cybersecurity Fundamentals",
+          "RecommendationScore": 0.632059,
+          "Rank": 1,
+          "Explanation": "Matches your preferred category; Matches your preferred learning level; Solid course rating; Popular among learners in your segment"
+        },
+        {
+          "CourseName": "Cyber Threat Intelligence",
+          "RecommendationScore": 0.564383,
+          "Rank": 2,
+          "Explanation": "Matches your preferred category; Reasonable level fit; Highly rated course; Popular among learners in your segment"
+        },
+        {
+          "CourseName": "Intro to Machine Learning",
+          "RecommendationScore": 0.531782,
+          "Rank": 3,
+          "Explanation": "Matches your preferred learning level; Highly rated course; Popular among learners in your segment; Compatible with your preferred course type"
+        },
+        {
+          "CourseName": "Affiliate Marketing",
+          "RecommendationScore": 0.528441,
+          "Rank": 4,
+          "Explanation": "Matches your preferred learning level; Highly rated course; Popular among learners in your segment; Compatible with your preferred course type"
+        },
+        {
+          "CourseName": "Digital Marketing",
+          "RecommendationScore": 0.516757,
+          "Rank": 5,
+          "Explanation": "Matches your preferred learning level; Highly rated course; Popular among learners in your segment; Compatible with your preferred course type"
+        }
+      ]
+    }
+  ]
+}

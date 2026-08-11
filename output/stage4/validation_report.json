@@ -1,0 +1,16 @@
+{
+  "learners_with_one_cluster": true,
+  "candidate_count_by_learner": {
+    "count": 3000.0,
+    "mean": 56.666666666666664,
+    "std": 4.352149195868242,
+    "min": 44.0,
+    "25%": 57.0,
+    "50%": 59.0,
+    "75%": 59.0,
+    "max": 59.0
+  },
+  "already_enrolled_removed": true,
+  "missing_course_metadata": 0,
+  "duplicate_pairs": 0
+}

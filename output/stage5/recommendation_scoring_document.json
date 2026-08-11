@@ -1,0 +1,21 @@
+{
+  "scoring_strategy": "Explainable weighted score using cluster relevance, category match, level match, course rating, cluster popularity, and course type match.",
+  "formula": "Score = 0.30*ClusterRelevance + 0.25*CategoryMatch + 0.20*LevelMatch + 0.15*CourseRatingNormalized + 0.05*ClusterPopularity + 0.05*CourseTypeMatch",
+  "component_scaling": {
+    "ClusterRelevance": "0-1 from normalized cluster-course frequency for the specific course",
+    "CategoryMatch": "1.0 when course category equals learner preferred category; otherwise 0.5 * (cluster category frequency / max cluster category frequency)",
+    "LevelMatch": "1.0 when course level equals learner preferred level; otherwise 0.5 * (cluster level frequency / max cluster level frequency)",
+    "CourseRatingNormalized": "Normalized to 0-1 using actual minimum and maximum course ratings in the Courses dataset",
+    "ClusterPopularity": "0-1 from normalized cluster category frequency for the course category",
+    "CourseTypeMatch": "1.0 when course type equals learner preferred type; otherwise 0.5 * (cluster type frequency / max cluster type frequency)"
+  },
+  "weights": {
+    "ClusterRelevance": 0.3,
+    "CategoryMatch": 0.25,
+    "LevelMatch": 0.2,
+    "CourseRatingNormalized": 0.15,
+    "ClusterPopularity": 0.05,
+    "CourseTypeMatch": 0.05
+  },
+  "notes": "Top-N recommendations are selected after scoring and then diversified to reduce duplicate-category recommendations while preserving relevance."
+}

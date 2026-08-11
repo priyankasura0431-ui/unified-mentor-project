@@ -1,0 +1,198 @@
+{
+  "sheets": {
+    "Users": {
+      "name": "Users",
+      "shape": [
+        3000,
+        5
+      ],
+      "columns": [
+        "UserID",
+        "UserName",
+        "Age",
+        "Gender",
+        "Email"
+      ],
+      "dtypes": {
+        "UserID": "str",
+        "UserName": "str",
+        "Age": "int64",
+        "Gender": "str",
+        "Email": "str"
+      },
+      "missing_values": {
+        "UserID": 0,
+        "UserName": 0,
+        "Age": 0,
+        "Gender": 0,
+        "Email": 0
+      },
+      "duplicate_rows": 0,
+      "unique_ids": {
+        "UserID": 3000
+      }
+    },
+    "Teachers": {
+      "name": "Teachers",
+      "shape": [
+        60,
+        7
+      ],
+      "columns": [
+        "TeacherID",
+        "TeacherName",
+        "Age",
+        "Gender",
+        "Expertise",
+        "YearsOfExperience",
+        "TeacherRating"
+      ],
+      "dtypes": {
+        "TeacherID": "str",
+        "TeacherName": "str",
+        "Age": "int64",
+        "Gender": "str",
+        "Expertise": "str",
+        "YearsOfExperience": "int64",
+        "TeacherRating": "float64"
+      },
+      "missing_values": {
+        "TeacherID": 0,
+        "TeacherName": 0,
+        "Age": 0,
+        "Gender": 0,
+        "Expertise": 0,
+        "YearsOfExperience": 0,
+        "TeacherRating": 0
+      },
+      "duplicate_rows": 0,
+      "unique_ids": {
+        "TeacherID": 60
+      }
+    },
+    "Courses": {
+      "name": "Courses",
+      "shape": [
+        60,
+        8
+      ],
+      "columns": [
+        "CourseID",
+        "CourseName",
+        "CourseCategory",
+        "CourseType",
+        "CourseLevel",
+        "CoursePrice",
+        "CourseDuration",
+        "CourseRating"
+      ],
+      "dtypes": {
+        "CourseID": "str",
+        "CourseName": "str",
+        "CourseCategory": "str",
+        "CourseType": "str",
+        "CourseLevel": "str",
+        "CoursePrice": "float64",
+        "CourseDuration": "float64",
+        "CourseRating": "float64"
+      },
+      "missing_values": {
+        "CourseID": 0,
+        "CourseName": 0,
+        "CourseCategory": 0,
+        "CourseType": 0,
+        "CourseLevel": 0,
+        "CoursePrice": 0,
+        "CourseDuration": 0,
+        "CourseRating": 0
+      },
+      "duplicate_rows": 0,
+      "unique_ids": {
+        "CourseID": 60
+      }
+    },
+    "Transactions": {
+      "name": "Transactions",
+      "shape": [
+        10000,
+        7
+      ],
+      "columns": [
+        "TransactionID",
+        "UserID",
+        "CourseID",
+        "TransactionDate",
+        "Amount",
+        "PaymentMethod",
+        "TeacherID"
+      ],
+      "dtypes": {
+        "TransactionID": "str",
+        "UserID": "str",
+        "CourseID": "str",
+        "TransactionDate": "datetime64[us]",
+        "Amount": "float64",
+        "PaymentMethod": "str",
+        "TeacherID": "str"
+      },
+      "missing_values": {
+        "TransactionID": 0,
+        "UserID": 0,
+        "CourseID": 0,
+        "TransactionDate": 0,
+        "Amount": 0,
+        "PaymentMethod": 0,
+        "TeacherID": 0
+      },
+      "duplicate_rows": 0,
+      "unique_ids": {
+        "TransactionID": 10000,
+        "UserID": 3000,
+        "CourseID": 60,
+        "TeacherID": 60
+      }
+    }
+  },
+  "relationships": {
+    "users_to_transactions": {
+      "missing_in_transactions": [],
+      "missing_in_users": []
+    },
+    "courses_to_transactions": {
+      "missing_in_transactions": [],
+      "missing_in_courses": []
+    },
+    "teachers_to_courses": {
+      "status": "not_available",
+      "reason": "Courses sheet does not contain a TeacherID column in the current workbook schema."
+    }
+  },
+  "notes": {
+    "date_column_parsed": true,
+    "numeric_columns_checked": [
+      "Age",
+      "YearsOfExperience",
+      "TeacherRating",
+      "CoursePrice",
+      "CourseDuration",
+      "CourseRating",
+      "Amount"
+    ],
+    "outlier_check": {
+      "Users.Age": 0,
+      "Teachers.Age": 0,
+      "Teachers.YearsOfExperience": 2,
+      "Teachers.TeacherRating": 0,
+      "Courses.CoursePrice": 0,
+      "Courses.CourseDuration": 0,
+      "Courses.CourseRating": 0,
+      "Transactions.Amount": 0
+    },
+    "cleaning_applied": [
+      "Trimmed whitespace from string columns",
+      "Converted TransactionDate to datetime",
+      "Coerced numeric features to numeric dtype",
+      "Retained rows and values without deleting records during Stage 1 cleaning"
+    ]
+  }
+}

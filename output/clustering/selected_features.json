@@ -1,0 +1,11 @@
+{
+  "selected_features": [
+    "Age",
+    "total_courses_enrolled",
+    "average_course_rating_enrolled",
+    "total_spending",
+    "average_spending",
+    "spending_variability",
+    "learning_depth_index"
+  ]
+}

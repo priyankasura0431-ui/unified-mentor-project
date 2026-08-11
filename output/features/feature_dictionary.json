@@ -1,0 +1,19 @@
+{
+  "Age": "User age in years from the Users sheet.",
+  "Gender": "User gender from the Users sheet.",
+  "total_courses_enrolled": "Count of unique courses associated with the learner via transactions.",
+  "enrollment_frequency": "Number of distinct transaction dates for the learner; reflects how often the learner engages over time.",
+  "number_of_transactions": "Total number of transaction rows for the learner.",
+  "unique_courses_enrolled": "Count of unique courses the learner appears in transactions for.",
+  "preferred_course_category": "Most common course category in the learner's transaction history.",
+  "preferred_course_level": "Most common course level in the learner's transaction history.",
+  "preferred_course_type": "Most common course type in the learner's transaction history.",
+  "average_course_rating_enrolled": "Mean CourseRating of the learner's enrolled courses.",
+  "total_spending": "Sum of transaction amounts for the learner.",
+  "average_spending": "Mean transaction amount for the learner.",
+  "median_spending": "Median transaction amount for the learner.",
+  "spending_variability": "Standard deviation of transaction amounts for the learner.",
+  "num_unique_categories_explored": "Count of distinct course categories that appear in the learner's transaction history.",
+  "diversity_score": "num_unique_categories_explored divided by the total number of unique course categories in Courses.",
+  "learning_depth_index": "Weighted level-depth score defined as (1*Beginner + 2*Intermediate + 3*Advanced) / (3 * total_enrollments), with 0 for learners having no transactions."
+}
